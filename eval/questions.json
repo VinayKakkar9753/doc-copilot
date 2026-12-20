@@ -1,0 +1,27 @@
+[
+  {"question": "How many days of carer's leave do I get, and when do I need a medical certificate?",
+   "must_include": ["10 days", "2 consecutive days", "medical certificate"]},
+  {"question": "Who needs to approve an expense claim of $1,500?",
+   "must_include": ["manager", "Finance Director"]},
+  {"question": "How long do I have to submit an expense claim?",
+   "must_include": ["30 days"]},
+  {"question": "How many days a week can I work from home?",
+   "must_include": ["2 days", "checklist"], "must_not_include": ["3 days"]},
+  {"question": "I'm a field technician. Can I work from home regularly?",
+   "must_include": ["not eligible"]},
+  {"question": "What class can I fly on a 5-hour flight?",
+   "must_include": ["premium economy"]},
+  {"question": "When must I report a workplace incident?",
+   "must_include": ["24 hours"]},
+  {"question": "I lost my fuel card. What should I do?",
+   "must_include": ["Fleet Coordinator", "same day"]},
+  {"question": "Can my partner drive the company car on the weekend?",
+   "must_include": ["family members may not|may not drive|not allowed to drive|cannot drive"]},
+  {"question": "What does a replacement access card cost?",
+   "must_include": ["$25"]},
+  {"question": "Can I bring my dog to the office?",
+   "expect_not_found": true},
+  {"question": "What is the company's parental leave policy?",
+   "expect_not_found": true}
+]
+
